@@ -18,4 +18,4 @@ La aplicación usada es una calculadora de la nota definitiva con tres cortes (3
 - [Evidencias](Evidencias): ejecuciones en verde y en rojo de los pasos 2, 3 y 4.
 - [Cobertura](Cobertura): reporte de JaCoCo.
 - [Rama‐protegida](Rama‐protegida): ruleset y Pull Request bloqueado.
-- [Reflexión final](Reflexión final): reflexión.
+- [Reflexión final](Reflexión-final): reflexión.
