@@ -19,3 +19,7 @@ La aplicación usada es una calculadora de la nota definitiva con tres cortes (3
 - [Cobertura](Cobertura): reporte de JaCoCo.
 - [Rama‐protegida](Rama‐protegida): ruleset y Pull Request bloqueado.
 - [Reflexión final](Reflexión-final): reflexión.
+
+---
+
+*Taller basado en el material del profesor César Augusto Vega Fernández – Diseño y Arquitectura de Software, Universidad de La Sabana (licencia CC BY-NC-SA 4.0).*
