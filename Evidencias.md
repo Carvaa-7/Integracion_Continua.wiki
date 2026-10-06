@@ -33,7 +33,7 @@ Se implementó `notaNecesariaTercerCorte(corte1, corte2)` en `CalculadoraNotas` 
 Se agregó el método `concepto(definitiva)` sin escribirle pruebas. **Todas las pruebas pasaron**, pero el pipeline quedó en rojo porque la cobertura de líneas bajó del 80%. JaCoCo reportó un mensaje como:
 
 ```
-Rule violated for bundle calculadora-notas: lines covered ratio is 0.XX, but expected minimum is 0.80
+Rule violated for bundle calculadora-notas: lines covered ratio is 0.72, but expected minimum is 0.80
 ```
 <img width="1916" height="397" alt="paso4-rojo" src="https://github.com/user-attachments/assets/54b356ae-ac11-48da-83b6-701d8e4cca93" />
 
