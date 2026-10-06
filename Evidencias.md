@@ -5,7 +5,6 @@
 Se agregó el archivo `integrantes.txt` y se hizo push. El pipeline se ejecutó correctamente: las 11 pruebas pasaron, se cumplió el umbral de cobertura y el build terminó en `BUILD SUCCESS`.
 
 <img width="1042" height="840" alt="paso2-actions-verde" src="https://github.com/user-attachments/assets/3092a2ca-413d-4914-a060-e463066ac9ea" />
--actions-verde.png`
 
 <img width="752" height="617" alt="image" src="https://github.com/user-attachments/assets/0dc87613-e102-4d1e-866e-3fd690bbf066" />
 
